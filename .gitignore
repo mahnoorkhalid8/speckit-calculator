@@ -1,0 +1,38 @@
+# Gitignore for Simple Calculator Project
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+*.egg-info/
+
+# Node.js / JavaScript / TypeScript
+node_modules/
+dist/
+build/
+*.log
+.env*
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Flask specific
+instance/
+
+# Pytest specific
+.pytest_cache/
+.coverage
+
+# Frontend build artifacts
+frontend/dist/
+frontend/build/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
